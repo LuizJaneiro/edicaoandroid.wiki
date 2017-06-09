@@ -24,14 +24,27 @@ Dito isso, esse é um documento que será atualizado constantemente, a medida qu
 **1.2.** Utilizar o comando de indentação do Android Studio, e não alterar nada depois. O comando pode ser feito com o atalho *control + alt + l* no Windows, *control + shift + alt + l* no Linux e *option + command + l* no Mac.
 
 **1.3.** A abertura de chaves deve seguir na mesma linha da Classe, método, função e etc.
-`//Certo
+```java
+//Certo
 class UseClass{
     private void useMethod(){
         if(x == y){
             //codigo
         }
     }
-}`
+}
+
+//Errado
+class UseClass
+{
+    func useMethod()
+    {
+        if (x == y)
+        {
+            //codigo
+        }
+    }
+```
  
 ## 2. Nomenclatura
  
